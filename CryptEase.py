@@ -99,7 +99,13 @@ def main_screen():
 
 main_screen()
               
+"""
+Secret Message Encryption and Decryption Tool
 
+Author: Nandana KP
+Created: 2026
+Description: Python Tkinter-based GUI tool for encrypting and decrypting messages.
+"""
 
 
                                                                               
@@ -108,3 +114,4 @@ main_screen()
 
 
  
+
