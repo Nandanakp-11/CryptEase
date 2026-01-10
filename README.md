@@ -18,6 +18,10 @@ This is a Python GUI-based tool that encrypts and decrypts secret messages.
 *Nandana KP*    
 GitHub: https://github.com/Nandanakp-11
 
+## Contributors
+*VishalRaja* - Contributed to add separate UI for Decryption and dynammic password system.
+Github: https://github.com/vishalrajal
+
 ## ▶️ How to Run
 ```bash
 python encrypt.py
